@@ -1,0 +1,6 @@
+{
+  "name": "MedyaAl",
+  "description": "Verdiğiniz internet adresindeki video ve müzik dosyalarını istediğiniz formata dönüştürüp indiren, ilerleme takibi ve indirme geçmişi sunan Vercel uyumlu web uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
